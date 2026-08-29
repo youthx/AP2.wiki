@@ -16,3 +16,4 @@
   * [Tutorial 10 — Breakout](10-breakout)
   * [Tutorial 11 — Top-down walker](11-top-down)
   * [Tutorial 12 — Desktop tool](12-desktop-tool)
+  * [Tutorial 13 — Tilemaps](13-tilemaps)

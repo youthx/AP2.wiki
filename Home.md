@@ -2,7 +2,7 @@
 
 **AP2** (**Application Primitives**) is a C17 kit for games and tools.
 
-Copyright (c) 2024-2026 Jack Waechter. MIT licensed. See [LICENSE](https://github.com/youthx/AP2/blob/988779e02f94ceb31d222ec4c16358a1a71de956/LICENSE).
+Copyright (c) 2024-2026 Jack Waechter. MIT licensed. See [LICENSE](https://github.com/youthx/AP2/blob/e2b6b49ad13e62369c920d4822d7b079dc4e9428/LICENSE).
 
 Draw with the short names (`AP_Clear`, `AP_FillRect`, `AP_Present`, `AP_DrawTexture`). They are macros over `AP_Render*`.
 
@@ -25,6 +25,7 @@ Draw with the short names (`AP_Clear`, `AP_FillRect`, `AP_Present`, `AP_DrawText
 7. [Immediate GUI](07-immediate-gui)
 8. [3D](08-3d)
 9. [Shaders and post-processing](09-shaders-and-post)
+13. [Tilemaps](13-tilemaps)
 
 ### Apps and games
 
