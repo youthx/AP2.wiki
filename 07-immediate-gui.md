@@ -109,4 +109,4 @@ Or `AP_GuiPushId("row0")` / `AP_GuiPopId()`.
 
 ## Next
 
-[3D](08-3d) · [Desktop tool](12-desktop-tool)
+[3D](08-3d) · [Desktop tool](12-desktop-tool) · [Advanced: retained-mode GUI](15-retained-gui)

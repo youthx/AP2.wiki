@@ -17,3 +17,7 @@
   * [Tutorial 11 — Top-down walker](11-top-down)
   * [Tutorial 12 — Desktop tool](12-desktop-tool)
   * [Tutorial 13 — Tilemaps](13-tilemaps)
+  * [Tutorial 14 — Advanced 3D: A PBR Product Scene](14-advanced-3d-scene)
+  * [Tutorial 15 — Advanced GUI: A Retained-Mode Desktop App](15-retained-gui)
+  * [Tutorial 16 — Camera Rigs and Cinematic Post-Processing](16-camera-rigs-and-post)
+  * [Tutorial 17 — Capstone: A Complete Application](17-capstone-app)
